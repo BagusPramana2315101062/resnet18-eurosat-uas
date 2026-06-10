@@ -1,0 +1,28 @@
+
+=== MODEL SUMMARY RESNET18-EUROSAT ===
+
+Model:
+ResNet18
+
+Modifikasi:
+Fully connected layer akhir diganti dari 1000 kelas ImageNet menjadi 10 kelas EuroSAT.
+
+Input model:
+224 x 224 x 3
+
+Output model:
+10 kelas
+
+Jumlah fitur sebelum fully connected:
+512
+
+Perhitungan parameter fully connected baru:
+Parameter = (input fitur + bias) x jumlah kelas
+Parameter = (512 + 1) x 10
+Parameter = 5130
+
+Total parameter model setelah modifikasi:
+11,181,642
+
+Total trainable parameter:
+11,181,642
