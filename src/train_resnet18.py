@@ -169,7 +169,7 @@ def save_training_plot(history_df):
 # =========================
 
 def main():
-    print("=== TRAINING RESNET18 EUROSTAT ===")
+    print("=== TRAINING RESNET18 EUROSAT ===")
     print("Device:", DEVICE)
 
     torch.manual_seed(RANDOM_STATE)

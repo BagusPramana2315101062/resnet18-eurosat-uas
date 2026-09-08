@@ -180,7 +180,7 @@ def save_sample_predictions(model, dataset, class_names, device, num_samples=12)
 # =========================
 
 def main():
-    print("=== EVALUASI RESNET18 EUROSTAT ===")
+    print("=== EVALUASI RESNET18 EUROSAT ===")
     print("Device:", DEVICE)
 
     if torch.cuda.is_available():

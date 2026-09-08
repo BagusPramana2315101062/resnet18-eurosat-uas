@@ -1,13 +1,24 @@
-.venv/
+# Python
 __pycache__/
 *.pyc
+*.egg-info/
+.pytest_cache/
 
+# Virtual environments
+.venv/
+
+# Dataset (large, not tracked)
 dataset/
+
+# Trained model weights (large, not tracked)
 models/
 *.pth
 
+# Environment / editor
 .env
 .vscode/
 .ipynb_checkpoints/
 
-outputs/*.pth
+# OS artifacts
+Thumbs.db
+.DS_Store

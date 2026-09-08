@@ -12,11 +12,9 @@ EXCLUDED_FOLDERS = {"allBands"}
 
 RANDOM_STATE = 42
 TRAIN_SIZE = 0.70
-VAL_SIZE = 0.15
-TEST_SIZE = 0.15
 
 
-def collect_image_paths(dataset_dir: Path) -> pd.DataFrame:
+def collect_image_paths(dataset_dir: Path) -> tuple[pd.DataFrame, dict]:
     class_folders = [
         p for p in dataset_dir.iterdir()
         if p.is_dir() and p.name not in EXCLUDED_FOLDERS
